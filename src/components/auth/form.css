@@ -1,0 +1,69 @@
+.auth-form {
+  width: 100%;
+  padding: 2rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .auth-form {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .auth-form {
+    padding: 1.5rem 5rem;
+  }
+}
+
+/* Phone Input Styling */
+.phone-input-wrapper {
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+
+.phone-input-wrapper .PhoneInputCountry {
+  padding: 0.625rem;
+  padding-right: 0.5rem;
+  margin: 0;
+}
+
+.phone-input-wrapper .PhoneInputInput {
+  border: none;
+  outline: none;
+  padding: 0.625rem 1rem;
+  padding-left: 0;
+  font-size: 0.875rem;
+  width: 100%;
+  background: transparent;
+}
+
+.phone-input-wrapper .PhoneInputInput:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+/* RTL phone input support */
+[dir="rtl"] .phone-input-wrapper {
+  direction: ltr;
+}
+
+[dir="rtl"] .phone-input-wrapper .PhoneInputInput {
+  text-align: left;
+}
+
+/* Custom checkbox */
+.peer:checked ~ div .lucide-check {
+  opacity: 1;
+}
+
+/* Hide scrollbar but keep scroll functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

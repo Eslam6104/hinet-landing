@@ -1,0 +1,540 @@
+{
+  "HomePage": {
+    "title": "Hello world!",
+    "about": "Go to the about page"
+  },
+  "Navigation": {
+    "home": "Home",
+    "howItWorks": "How It Works",
+    "features": "Features",
+    "testimonials": "Testimonials",
+    "faq": "FAQ",
+    "forBusiness": "For Business",
+    "forTravelers": "For Travelers",
+    "forBusinesses": "For Businesses",
+    "contact": "Contact",
+    "getApp": "Get the App",
+    "getApiAccess": "Get API Access",
+    "signIn": "Sign In",
+    "switchLanguage": "Switch Language"
+  },
+  "Hero": {
+    "launchBadge": "White-Label eSIM Platform for Businesses",
+    "titleStart": "Sell ",
+    "titleHighlight": "eSIM",
+    "titleMiddle": " to the World",
+    "titleEnd": "— Under Your Brand",
+    "description": "HiNet B2B gives you a single powerful API to sell eSIM packages across 200+ countries under your own brand. Set your own margins, deliver instantly, and scale",
+    "getStarted": "Get Started Free",
+    "bookDemo": "Book A Demo"
+  },
+  "HowItWorks": {
+    "badge": "How It Works",
+    "titleHighlight": "Four",
+    "titleEnd": " Simple Steps",
+    "description": "From sign-up to eSIM delivery in minutes. Our streamlined process gets your business connected instantly.",
+    "steps": {
+      "step1": {
+        "title": "Create Account",
+        "description": "Register your company and get API keys for testing and production environments."
+      },
+      "step2": {
+        "title": "Top Up Balance",
+        "description": "Fund your prepaid balance via bank transfer or online payment. Pay as you go."
+      },
+      "step3": {
+        "title": "Order eSIMs",
+        "description": "Browse packages by country and data plan. Order via our portal or API integration."
+      },
+      "step4": {
+        "title": "Instant Delivery",
+        "description": "Receive activation code and QR instantly. Your customers are online within seconds."
+      }
+    }
+  },
+  "Contact": {
+    "title": "We'd love to hear from you.",
+    "subtitle": "Have a question about HiNet or need support ?",
+    "gmail": "hinet@gmail.com",
+    "phone": "+966 00000 00000",
+    "form": {
+      "name": {
+        "lbl": "Name",
+        "placeholder": "Enter your name"
+      },
+      "email": {
+        "lbl": "Email",
+        "placeholder": "Enter your email"
+      },
+      "phone": {
+        "lbl": "Phone Number",
+        "placeholder": "Enter your phone Number"
+      },
+      "message": {
+        "lbl": "Message",
+        "placeholder": "Your Message..."
+      },
+      "business": {
+        "companyName": {
+          "lbl": "Company Name"
+        },
+        "email": {
+          "lbl": "Business Email"
+        },
+        "service": {
+          "lbl": "Service of Interest",
+          "placeholder": "Select",
+          "options": {
+            "api": "API Access",
+            "whiteLabel": "White-Label Platform",
+            "partnership": "Partnership",
+            "affiliate": "Affiliate Marketing"
+          }
+        },
+        "message": {
+          "lbl": "About Your Company"
+        }
+      },
+      "submit": "Submit",
+      "errors": {
+        "nameRequired": "Name must be at least 2 characters",
+        "emailInvalid": "Please enter a valid email address",
+        "messageRequired": "Message must be at least 10 characters",
+        "tooMany": "Too many requests. Please try again later.",
+        "generic": "Something went wrong. Please try again.",
+        "phoneInvalid": "Please enter a valid phone number"
+      },
+      "success": "Your message has been sent successfully!",
+      "successTitle": "Message Sent!",
+      "successDesc": "Thank you for reaching out. We'll get back to you as soon as possible.",
+      "sendAnother": "Send Another Message",
+      "submitting": "Sending..."
+    },
+    "underForm": {
+      "title": "Start Selling eSIMs Under Your Brand Today",
+      "description": "No infrastructure costs. No complexity. Get your API keys, integrate in hours, and go live with full white-label eSIM in days.",
+      "button": "Get Started — It's Free to Test"
+    }
+  },
+  "SignUp": {
+    "title": "Get Started with ",
+    "titleSpan": "HiNet",
+    "subtitle": "Register your business and get started in minutes.",
+    "steps": {
+      "step1": "Register",
+      "step2": "We Review",
+      "step3": "Get Email",
+      "step4": "You're In"
+    },
+    "form": {
+      "companyName": {
+        "lbl": "Company Name",
+        "placeholder": "e.g. Acme Technologies"
+      },
+      "firstName": {
+        "lbl": "First Name",
+        "placeholder": "e.g. Omar"
+      },
+      "lastName": {
+        "lbl": "Last Name",
+        "placeholder": "e.g. Atwan"
+      },
+      "email": {
+        "lbl": "Business Email",
+        "placeholder": "you@company.com"
+      },
+      "crn": {
+        "lbl": "Commercial Registration No.",
+        "placeholder": "e.g. xxxxxxxxxxxx"
+      },
+      "phone": {
+        "lbl": "Phone Number",
+        "optional": "Optional",
+        "placeholder": "+966 xx xxx xxxx"
+      },
+      "terms": {
+        "text": "I agree to the",
+        "termsLink": "Terms of Service",
+        "and": "and",
+        "privacyLink": "Privacy Policy"
+      },
+      "note": {
+        "lbl": "Tell us why you'd love to work with us",
+        "placeholder": "write here..."
+      },
+      "errors": {
+        "noteRequired": "Please tell us why you'd love to work with us",
+        "companyNameMin": "Company name must be at least 2 characters",
+        "companyNameMax": "Company name must be at most 300 characters",
+        "firstNameRequired": "First name is required",
+        "firstNameMax": "First name must be at most 100 characters",
+        "lastNameRequired": "Last name is required",
+        "lastNameMax": "Last name must be at most 100 characters",
+        "crnMax": "Registration number must be at most 50 characters",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Please enter a valid email address",
+        "emailMax": "Email must be at most 255 characters",
+        "emailPersonal": "Please use a business email (personal emails like Gmail, Yahoo are not accepted)",
+        "emailExists": "This email is already registered",
+        "phoneInvalid": "Please enter a valid phone number",
+        "termsRequired": "You must accept the Terms & Privacy Policy",
+        "validationFailed": "Please check the form and fix the highlighted errors",
+        "rateLimited": "Too many attempts. Please try again in a few minutes",
+        "networkError": "Network error. Please check your connection and try again",
+        "generic": "Something went wrong. Please try again later"
+      },
+      "submit": "Create Account →",
+      "submitting": "Creating...",
+      "successMessage": "Your application has been submitted successfully!",
+      "underSubmit": "Already a partner?",
+      "underSubmitSpan": " Sign In"
+    }
+  },
+  "SignUpSuccess": {
+    "title": "Application Submitted!",
+    "subtitle": "Thank you for registering with HiNet",
+    "description": "Our team will review your application and get back to you shortly. Once approved, you'll receive an email with a link to set up your password and access your dashboard.",
+    "whatNext": "What happens next?",
+    "steps": {
+      "step1": "Our team reviews your application (usually within 24 hours)",
+      "step2": "You'll receive an approval email with a secure link",
+      "step3": "Set your password and access your dashboard",
+      "step4": "Start integrating eSIMs into your platform"
+    },
+    "backHome": "Back to Home",
+    "contactUs": "Contact Support"
+  },
+  "SignIn": {
+    "title": "Welcome Back",
+    "titleSpan": "HiNet",
+    "title_p2": "Partner",
+    "subtitle": "Enter your credentials to continue.",
+    "form": {
+      "email": {
+        "lbl": "Business Email",
+        "placeholder": "you@company.com"
+      },
+      "password": {
+        "lbl": "Password",
+        "placeholder": "xxxxxxxxxxxx"
+      },
+      "submit": "Sign In",
+      "underSubmit": "Don't have an account?",
+      "underSubmitSpan": " Sign Up"
+    }
+  },
+  "FeaturesSection": {
+    "badge": "Features",
+    "titleStart": "Powerful Features Built for ",
+    "titleHighlight": "Scalable",
+    "titleEnd": " Integration",
+    "description": "Discover developer-focused features designed to streamline your eSIM workflows, enhance security, and boost performance.",
+    "cards": {
+      "analytics": {
+        "title": "Real-Time Analytics",
+        "description": "Monitor and analyze your eSIM orders, balance usage, and API consumption throughout the month, helping you stay on track and make informed decisions."
+      },
+      "whiteLabel": {
+        "title": "Full White-Label Control",
+        "description": "Your brand, your pricing, your customers. Every eSIM package, QR code, and activation appears under your company. Complete control over margins."
+      },
+      "performance": {
+        "title": "API Performance Monitor",
+        "description": "Track every API call, monitor success rates, and identify issues before they affect your customers. Full request logging and audit trails."
+      },
+      "coverage": {
+        "title": "Global Coverage Insights",
+        "description": "Track eSIM activation across 200+ countries in real-time, helping you identify top-performing markets and optimize your offerings."
+      }
+    }
+  },
+  "SecuritySection": {
+    "badge": "Security & Trust",
+    "titleStart": "Enterprise-Grade ",
+    "titleHighlight": "Security",
+    "titleEnd": "",
+    "description": "Your data and transactions are protected with industry-leading security standards.",
+    "cards": {
+      "secureApi": {
+        "title": "Secure API Keys",
+        "description": "Unique API keys for testing and production with role-based access control and key rotation support."
+      },
+      "isolatedEnv": {
+        "title": "Isolated Environments",
+        "description": "Completely separate testing and production backends with independent databases — zero risk of data leakage."
+      },
+      "encryptedTrans": {
+        "title": "Encrypted Transactions",
+        "description": "All API calls and data transfers are encrypted with TLS 1.3. Your business data stays confidential."
+      },
+      "auditLog": {
+        "title": "Audit & Logging",
+        "description": "Complete transaction logs and audit trails. Track every order, balance change, and API call in real-time."
+      }
+    }
+  },
+  "Why": {
+    "badge": "Features",
+    "titleStart": "Why Travelers Choose ",
+    "titleHighlight": "HiNet",
+    "description": "Experience the future of mobile connectivity with features designed for the modern explorer.",
+    "quote": "Because you deserve a connectivity partner that works as hard as you travel.",
+    "features": {
+      "security": {
+        "title": "Bulletproof Connection",
+        "description": "Encrypted data on top-tier global networks. Your privacy and signal are always protected."
+      },
+      "speed": {
+        "title": "Pure 5G Speed",
+        "description": "High-speed 5G/4G networks instantly. No throttling, just pure performance for everything you do."
+      },
+      "setup": {
+        "title": "Zero-Effort Setup",
+        "description": "Scan a QR code and go online. No SIM tools, no plastic, and no wasted time."
+      },
+      "delivery": {
+        "title": "Instant Delivery",
+        "description": "Your eSIM is delivered the millisecond you buy it. Ready at home, on the plane, or at the gate."
+      }
+    }
+  },
+  "About": {
+    "badge": "Testimonials",
+    "titleStart": "What Travelers Say About ",
+    "titleHighlight": "HiNet",
+    "description": "Honest experiences from people who rely on HiNet around the world",
+    "testimonials": {
+      "t1": {
+        "quote": "The results speak for themselves—from start to finish.",
+        "name": "Aya Atwan",
+        "role": "Business owner"
+      },
+      "t2": {
+        "quote": "I've always been afraid of complicated setups, but HiNet made me feel comfortable and at ease. Wonderful experience!",
+        "name": "Omar Atwan",
+        "role": "Small business owner"
+      },
+      "t3": {
+        "quote": "The results speak for themselves—from start to finish.",
+        "name": "Aya Atwan",
+        "role": "Business owner"
+      }
+    }
+  },
+  "FAQ": {
+    "badge": "FAQ",
+    "title": "You've Got Questions, We've Got Connections.",
+    "description": "Everything you need to know about HiNet eSIMs, setup, and global coverage.",
+    "contactUs": "Contact Us",
+    "questions": {
+      "q1": {
+        "question": "What exactly is an eSIM, and how does it work?",
+        "answer": "An eSIM is a digital version of the physical SIM card you already use. It's embedded in your phone, allowing you to download a data plan instantly without swapping plastic cards. Just scan, activate, and you're online."
+      },
+      "q2": {
+        "question": "What is the HiNet App?",
+        "answer": "The HiNet App is your gateway to global connectivity. It allows you to purchase, manage, and activate eSIMs for over 190 countries, track your data usage in real-time, and top up your plan whenever you need more data."
+      },
+      "q3": {
+        "question": "How do I install an eSIM?",
+        "answer": "Installing an eSIM is easy. After purchasing a plan, you'll receive a QR code. Simply go to your phone's cellular settings, select 'Add eSIM', and scan the QR code. Follow the on-screen instructions, and you'll be set up in minutes."
+      },
+      "q4": {
+        "question": "Which devices support eSIM?",
+        "answer": "Most modern smartphones, including iPhone 11 and later, Samsung Galaxy S20 and later, and Google Pixel 3 and later, support eSIM technology."
+      }
+    }
+  },
+  "Advice": {
+    "title": "Start Selling eSIMs Under Your Brand Today",
+    "description": "No infrastructure costs. No complexity. Get your API keys, integrate in hours, and go live with full white-label eSIM in days.",
+    "button": "Get Started — Contact Us"
+  },
+  "TravelersHero": {
+    "launchBadge": "Launch Global eSIM. Instantly.",
+    "titleStart": "Stay ",
+    "titleHighlight": "Connected",
+    "titleMiddle": ",",
+    "titleEnd": "Everywhere ✈️ You Go.",
+    "description": "Get instant access to local data at local prices in 190+ countries. No roaming fees, no physical SIM cards."
+  },
+  "TravelersHowItWorks": {
+    "badge": "How It Works",
+    "titleHighlight": "Three",
+    "titleEnd": " Steps to Global Freedom",
+    "description": "Forget physical SIM cards and roaming headaches. Here's how you get connected in seconds.",
+    "steps": {
+      "step1": {
+        "title": "Find Your Destination",
+        "description": "Browse over 190+ countries and choose the data plan that fits your trip. From a quick layover to a month-long adventure."
+      },
+      "step2": {
+        "title": "Pick Your Plan",
+        "description": "Compare local and regional packages with transparent pricing. No hidden fees, just pure high-speed data."
+      },
+      "step3": {
+        "title": "Install & Activate",
+        "description": "Scan your unique QR code or install manually through the app. Switch on your eSIM the moment your plane touches the tarmac."
+      }
+    }
+  },
+  "TravelersCTA": {
+    "title": "Never Land Without a Connection.",
+    "description": "Download HiNet App Tech Now and Make Your at your doorstep, anytime, anywhere !"
+  },
+  "Footer": {
+    "privacy": "Privacy & Policy",
+    "rights": "© 2026 Utr . All right reserved"
+  },
+  "Legal": {
+    "titleTerms": "Terms & Conditions",
+    "titlePrivacy": "Privacy Policy",
+    "descTerms": "Please read these terms carefully before using our services",
+    "descPrivacy": "We care about your privacy and data security",
+    "btnTerms": "Terms & Conditions",
+    "btnPrivacy": "Privacy Policy",
+    "questions": "Have questions? Contact us and we will be happy to help",
+    "termsData": [
+      {
+        "title": "1. Introduction",
+        "content": "Welcome to HiNet. These terms and conditions govern your use of the HiNet app and services. By using our services, you agree to be bound by these terms. If you do not agree, please do not use our services.\n\nLast updated: October 29, 2025"
+      },
+      {
+        "title": "2. Service Definition",
+        "content": "HiNet is a platform providing eSIM services for use in over 200 countries worldwide. The service allows users to purchase and activate cellular data plans via the app without needing a physical SIM."
+      },
+      {
+        "title": "3. Eligibility & Registration",
+        "items": [
+          "You must be of legal age in your country to use our services.",
+          "By using HiNet, you confirm you have the legal capacity to enter a binding contract.",
+          "You must provide accurate and complete information during registration.",
+          "You are responsible for maintaining the confidentiality of your account details."
+        ]
+      },
+      {
+        "title": "4. Services & Plans",
+        "items": [
+          "You can purchase data plans through the app. All prices include applicable taxes.",
+          "After purchase, you will receive activation instructions via the app.",
+          "Each plan has a specific validity period starting from the activation date.",
+          "Expired plans cannot be refunded or extended."
+        ]
+      },
+      {
+        "title": "5. Payment & Billing",
+        "items": [
+          "We accept payments via credit cards, debit cards, and e-wallets.",
+          "We reserve the right to change service prices with prior notice.",
+          "You will receive an electronic receipt for each purchase via email."
+        ]
+      },
+      {
+        "title": "6. Refund & Cancellation Policy",
+        "items": [
+          "You can request a refund within 24 hours of purchase if the plan is unactivated.",
+          "Once activated, refunds are only issued for documented technical failures.",
+          "You can cancel your subscription at any time through the app."
+        ]
+      },
+      {
+        "title": "7. Acceptable Use",
+        "items": [
+          "Use the service only for lawful and legitimate purposes.",
+          "Do not use the service for illegal or harmful activities.",
+          "Do not attempt to hack or disrupt the security of the service.",
+          "Do not resell or transfer the service without prior permission."
+        ]
+      },
+      {
+        "title": "8. Limitation of Liability",
+        "content": "HiNet is not liable for direct or indirect damages resulting from the use or inability to use the service, including data loss or profit loss. Connection quality may be affected by factors beyond our control."
+      },
+      {
+        "title": "9. Intellectual Property",
+        "content": "All rights and intellectual property in the app, service, and content belong to HiNet. You may not copy, modify, or distribute any part of the service without written permission."
+      },
+      {
+        "title": "10. Governing Law",
+        "content": "These terms are governed by the laws of Saudi Arabia. Any disputes arising from these terms will be subject to the exclusive jurisdiction of the competent courts in Saudi Arabia."
+      },
+      {
+        "title": "11. Contact Us",
+        "content": "If you have questions about these terms, contact us at: support@hinet.sa"
+      }
+    ],
+    "privacyData": [
+      {
+        "title": "1. Introduction",
+        "content": "At HiNet, we are committed to protecting your privacy and personal information. This Privacy Policy explains how we collect, use, and protect the information we obtain when you use our app and services.\n\nLast updated: October 29, 2025"
+      },
+      {
+        "title": "2. Information We Collect",
+        "items": [
+          "Account info: Name, email address, phone number.",
+          "Payment info: Credit card details or payment methods (fully encrypted).",
+          "Device info: Device type, OS, unique device identifier.",
+          "Usage info: Purchased plans, data consumption, transaction history.",
+          "IP address and approximate geographic location.",
+          "Cookies and similar tracking technologies."
+        ]
+      },
+      {
+        "title": "3. How We Use Your Information",
+        "items": [
+          "Service Delivery: To activate and manage your eSIM account.",
+          "Payment Processing: To process transactions and billing.",
+          "Communication: To send updates, important notices, and support.",
+          "Service Improvement: To analyze usage and improve the app.",
+          "Security & Protection: To prevent fraud and protect our services.",
+          "Legal Compliance: To comply with applicable laws and regulations."
+        ]
+      },
+      {
+        "title": "4. Information Sharing",
+        "content": "We do not sell your personal information to third parties. We only share information with trusted service providers for payment processing, network services, and hosting, or when legally required."
+      },
+      {
+        "title": "5. Data Security",
+        "items": [
+          "Data encryption during transmission and storage (SSL/TLS).",
+          "Secure servers with advanced firewalls.",
+          "Multi-factor authentication.",
+          "Continuous monitoring for suspicious activities.",
+          "Regular security assessments and employee training."
+        ]
+      },
+      {
+        "title": "6. Your Rights",
+        "items": [
+          "Access: Request a copy of the information we hold about you.",
+          "Correction: Update or correct your personal info.",
+          "Deletion: Request deletion of your personal info.",
+          "Objection: Object to the processing of your info.",
+          "Withdraw Consent: Withdraw your consent at any time."
+        ]
+      },
+      {
+        "title": "7. Cookies",
+        "items": [
+          "Remembering your preferences and settings.",
+          "Analyzing how you use our services.",
+          "Improving user experience.",
+          "Measuring marketing campaign effectiveness."
+        ]
+      },
+      {
+        "title": "8. Children's Privacy",
+        "content": "Our services are not directed to children under 18. We do not knowingly collect personal info from children. If we learn of this, we will take immediate steps to delete it."
+      },
+      {
+        "title": "9. Changes to Privacy Policy",
+        "content": "We may update this policy periodically. We will notify you of material changes by posting the updated policy and updating the date or sending an email notice."
+      },
+      {
+        "title": "10. Contact Us",
+        "content": "If you have questions or concerns about this policy, please contact us: support@hinet.sa"
+      }
+    ]
+  }
+}
